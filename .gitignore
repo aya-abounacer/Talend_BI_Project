@@ -1,0 +1,16 @@
+# Ignore binaries and compiled files
+*.class
+bin/
+build/
+target/
+
+# Ignore temporary files and logs
+*.log
+*.tmp
+
+# Ignore local context files with passwords
+*.context
+
+# Ignore Eclipse / IDE settings (optional)
+.settings/
+.metadata/
